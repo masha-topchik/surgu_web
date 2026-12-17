@@ -2,7 +2,7 @@ import { Pool } from 'pg'
 
 const pool = new Pool({
   user: 'postgres',
-  password: 'mysecretpassword',
+  password: '1111',
   host: 'localhost',
   port: 5432,
   database: 'notes',
